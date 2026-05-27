@@ -1,41 +1,57 @@
 /**
- * Below are the colors that are used in the app. The colors are defined in the light and dark mode.
- * There are many other ways to style your app. For example, [Nativewind](https://www.nativewind.dev/), [Tamagui](https://tamagui.dev/), [unistyles](https://reactnativeunistyles.vercel.app), etc.
+ * HymnalApp Color Palette
+ * Church-appropriate theme with Deep Royal Blue, Gold, White, and Soft Red
  */
 
 import { Platform } from 'react-native';
 
-const tintColorLight = '#0a7ea4';
-const tintColorDark = '#fff';
+// Church-appropriate colors
+const DEEP_ROYAL_BLUE = '#1a237e';
+const GOLD = '#ffd700';
+const WHITE = '#ffffff';
+const SOFT_RED = '#c62828';
+const LIGHT_GRAY = '#f9f9f9';
+const DARK_GRAY = '#999999';
 
 export const Colors = {
   light: {
-    text: '#11181C',
-    background: '#fff',
-    tint: tintColorLight,
-    icon: '#687076',
-    tabIconDefault: '#687076',
-    tabIconSelected: tintColorLight,
+    text: '#333333',
+    background: '#ffffff',
+    tint: GOLD,
+    icon: DEEP_ROYAL_BLUE,
+    tabIconDefault: DARK_GRAY,
+    tabIconSelected: GOLD,
+    primary: DEEP_ROYAL_BLUE,
+    accent: GOLD,
+    secondary: SOFT_RED,
   },
   dark: {
-    text: '#ECEDEE',
-    background: '#151718',
-    tint: tintColorDark,
-    icon: '#9BA1A6',
-    tabIconDefault: '#9BA1A6',
-    tabIconSelected: tintColorDark,
+    text: '#f0f0f0',
+    background: '#1a1a1a',
+    tint: GOLD,
+    icon: GOLD,
+    tabIconDefault: DARK_GRAY,
+    tabIconSelected: GOLD,
+    primary: GOLD,
+    accent: SOFT_RED,
+    secondary: DEEP_ROYAL_BLUE,
   },
+};
+
+export const ChurchColors = {
+  primary: DEEP_ROYAL_BLUE,     // Deep Royal Blue
+  accent: GOLD,                 // Gold
+  background: WHITE,            // White
+  secondary: SOFT_RED,          // Soft Red
+  lightGray: LIGHT_GRAY,
+  darkGray: DARK_GRAY,
 };
 
 export const Fonts = Platform.select({
   ios: {
-    /** iOS `UIFontDescriptorSystemDesignDefault` */
     sans: 'system-ui',
-    /** iOS `UIFontDescriptorSystemDesignSerif` */
-    serif: 'ui-serif',
-    /** iOS `UIFontDescriptorSystemDesignRounded` */
+    serif: 'Georgia',
     rounded: 'ui-rounded',
-    /** iOS `UIFontDescriptorSystemDesignMonospaced` */
     mono: 'ui-monospace',
   },
   default: {
